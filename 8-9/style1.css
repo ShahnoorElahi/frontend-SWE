@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 900px;
+}
+nav, button{
+    background-color: #100315;
+    color: aliceblue;
+}
+li{
+    padding: 5px 10px;
+}
+ @keyframes colorCycle{
+    0%{background-image: url('https://as1.ftcdn.net/jpg/01/36/37/58/1000_F_136375846_C1AF7kkUz1H1sUJmKL7S3NRCcITKCC9F.jpg');}
+    17%{background-image: url('https://as1.ftcdn.net/jpg/01/36/37/58/1000_F_136375846_C1AF7kkUz1H1sUJmKL7S3NRCcITKCC9F.jpg');}
+    50%{background-image: url('https://newsflash.tdsynnex.co.uk/img/hermes/Cybersecurity-team-responds-to-rising-concern-over-dark-web-by-adding-Trillion-to-its-portfolio.jpg');}
+    100%{
+        background-image: url('https://images.justwatch.com/backdrop/96089952/s640/unfriended-dark-web');
+      
+    }
+
+
+ }
+ .box-4{
+    text-align: center;
+    padding: 150px 380px;   
+    height: 70vh;
+   animation: colorCycle 8s infinite;
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   gap: 10px;
+
+ }
+ h2{
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 2px 3px 4px red;
+    color: aliceblue;
+ 
+ }
+ p{
+    color: aliceblue;
+ }
+ button{
+    padding: 15px 20px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+ }
+ button:hover{
+    background-color: aliceblue;
+    color:rgb(112, 12, 79) ;
+ }
+ nav ul li{
+    list-style: none;
+    
+ }
+ nav ul li:hover{
+    background-color: blanchedalmond;
+    cursor: pointer;
+ }
+ nav ul {
+   display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+ }
+ nav{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    
+ }

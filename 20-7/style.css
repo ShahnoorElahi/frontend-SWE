@@ -1,0 +1,92 @@
+body{
+    margin: 0%;
+}
+*{
+    box-sizing: border-box;
+}
+
+.parent{
+    background-color: orangered;
+    padding: 50px 50px 0px 50px;
+}
+.menu{
+    background-color: black;
+    width: 90vw;
+    margin: 0px auto;
+    text-align: left;
+    padding: 00px 50px;
+}
+.box{
+    color: aliceblue;
+    padding: 20px 20px;
+    display: inline-block;
+}
+.content{
+    text-align: center;
+    padding: 100px 0;
+}
+.box1{
+    /* color: aliceblue; */
+    padding: 20px 20px;
+    margin: 1%;
+    width: 27%;
+    display: inline-block;
+}
+.menu1{
+        background-color: blue;
+        width: 90vw;
+        border-radius: 20px;
+        margin: 0px auto;
+        padding: 00px 50px;
+        color: aliceblue;
+        position: absolute;
+        bottom: -35%;
+}
+.box2{
+    /* color: aliceblue; */
+    padding: 20px 20px;
+    margin: 1%;
+    width: 37%;
+    display: inline-block;
+}
+.box3{
+    /* color: aliceblue; */
+    padding: 20px 20px;
+    margin: 1%;
+    width: 55%;
+    display: inline-block;
+}
+.in{
+    width: 70%;
+    border-radius: 50px;
+    padding: 5px 10px;
+}
+.btn{
+    width: 23%;
+    padding: 5px 10px;
+    border-radius: 50px;
+    background-color: white;
+    color: gray;
+}
+.footer{
+    background-color: darkslategray;
+    padding: 50px;
+    width: 100vw;
+}
+.box4{
+    /* color: aliceblue; */
+    padding: 20px 20px;
+    position: relative;
+    top: 18px;
+    margin: 1%;
+    width: 55%;
+    display: inline-block;
+    text-align: right;
+}
+.menu3{
+    text-align: center;
+}
+.box5{
+    width: 22%;
+    display: inline-block;
+}

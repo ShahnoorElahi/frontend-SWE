@@ -1,0 +1,66 @@
+/* Universal Selector */
+*{
+    margin: 0;  
+}
+/* element selector */
+li{
+    color: rgb(15, 5, 47);
+    background: #b49292;
+}
+/* class select */
+.lst{
+    color: blue;
+}
+.lst1{
+    font-size: 12px;
+}
+/* ID SELECTOR */
+#main{
+    background-color: blueviolet;
+}
+/* group selector */
+li , p{
+    font-weight: bolder;
+}
+/* decent(pori nasal) vs child(only direct child) */
+/* Descendant Selector */
+div p{
+    color: darkolivegreen;
+}
+/* Child Selector */
+ol > li{
+    list-style-type: circle;
+}
+/* Pseudo classes */
+button:hover{
+    background-color: aqua;
+}
+p:nth-child(3){
+    color: aqua;
+}
+p::before{
+    /* content: "✔️"; */
+}
+p::after{
+    content: "🌱";
+}
+p::first-letter{
+    color:black;
+    font-size: 40px;
+}
+p::first-line{
+    background-color: rgb(165, 150, 178);
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(96, 96, 6);
+    border: 2px solid black;
+    padding: 12px;
+}
+/* decent(pori nasal) vs child(only direct child) */
+/* .container p { */
+.container > p {
+
+    color: blue;
+}

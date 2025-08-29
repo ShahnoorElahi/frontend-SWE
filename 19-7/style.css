@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 15px;
+}
+#red{
+    color: red
+}
+.yellow{
+    color: yellow;
+}
+.purple{
+    color: purple;
+}
+h1{
+    color: aqua
+}
+
+/*!important->inline css-> id-> class ->element */
+.box{
+    margin: 12px auto;
+    width: 50vw;
+    height: 20vh;
+    background-color: blueviolet;
+    border: 2px solid black;
+    padding: 20px;
+}
+.content{
+    padding: 20px;
+    margin: 12px auto;
+    width: 50vw;
+    height: 20vh;
+    font-size: 12px;
+    background-color: chocolate;
+    outline: 2px dashed blue;
+    outline-offset: 20px;
+    box-shadow: inset 0px 1px 10px 20px pink;
+}
+.content p{
+    /* inherit from parent */
+    /* font-size: 2em; */
+    /* inherit from root */
+    text-shadow: 5px 10px 15px aqua;
+    font-size: 2rem;
+}

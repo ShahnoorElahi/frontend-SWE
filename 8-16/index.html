@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: bisque;
+    }
+    .container{
+        width:400px;
+        text-align: center;
+        padding: 50px;
+        margin: auto;
+        background-color: white;
+    }
+    #taskInput{
+        padding: 5px 10px;
+        border-radius: 2px solid black;
+        flex: 1;
+    }
+    button{
+        padding: 5px 10px;
+        border-radius: 5px;
+        background-color: burlywood;
+        color: black;
+    }
+    li{
+        text-decoration: none;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        padding: 5px 10px;
+        background-color: cornflowerblue;
+        border-radius: 5px;
+        margin: 5px;
+        width: 300px;
+    }
+
+</style>
+<body>
+    <div class="container">
+        <h1>TO DO LIST</h1>
+        <div class="input-section">
+            <input type="text" placeholder="Add new task" id="taskInput">
+            <button id="addBtn">Add</button>
+        </div>
+        <ul id="taskList"></ul>
+    </div>
+    <script>
+        const Btn = document.getElementById("addBtn");
+        const inp = document.getElementById('taskInput');
+        const taskList = document.getElementById('taskList');
+        Btn.addEventListener('click', addtask);
+        function addtask() {
+            const taskText = inp.value.trim();
+            if (taskText === "") {
+                alert("please enter a task");
+                return;
+            }
+            const li = document.createElement('li');
+            const span = document.createElement('span');
+            span.textContent = taskText;
+            li.appendChild(span);
+            const deleteBtn = document.createElement('button');
+            deleteBtn.classList.add('delete');
+            deleteBtn.textContent = "Delete";
+            deleteBtn.addEventListener('click', () => {
+                taskList.removeChild(li);
+            });
+            li.appendChild(deleteBtn);
+            taskList.appendChild(li);
+            inp.value = "";
+        }
+    </script>
+</body>
+
+</html>

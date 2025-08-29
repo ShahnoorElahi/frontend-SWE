@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector Example</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #333366; 
+        }
+
+        .selector-section {
+            background-color: #333366;
+            color: white;
+            padding: 10px;
+        }
+
+        .selector-section h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            padding: 5px 0;
+        }
+
+        .universal-selector {
+            color: blue;
+        }
+
+        .class-selector {
+            background-color: purple;
+            color: white;
+            padding: 2px 5px;
+            display: inline-block; 
+        }
+
+        .id-selector {
+            background-color: purple;
+            color: white;
+            padding: 2px 5px;
+            display: inline-block;
+        }
+
+        .highlighted-text {
+            background-color: #d1c4e9; 
+            padding: 5px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .highlighted-text span {
+            color: #4CAF50; 
+            margin-right: 5px;
+        }
+
+        .highlighted-text.green-background {
+            background-color: #a7f7f7; 
+        }
+
+        .leaf-emoji {
+            font-size: 1.2em; 
+            margin-left: 5px;
+        }
+
+        .submit-button {
+            padding: 8px 15px;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .info-box {
+            background-color: #8b8000; 
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+            width: 200px;
+            box-sizing: border-box;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="selector-section">
+        <h3>selector</h3>
+        <ol>
+            <li><span class="universal-selector">Universal Selector</span></li>
+            <li>Element Selector</li>
+            <li><span class="class-selector">Class Selector</span></li>
+            <li><span class="id-selector">ID Selector</span></li>
+            <li>Group Selector</li>
+            <li>Descendant Selector</li>
+            <li>Child Selector</li>
+        </ol>
+    </div>
+
+    <div class="highlighted-text">
+        <span>&#x2713;</span> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cumque, rerum?<span class="leaf-emoji">&#x1F331;</span>
+    </div>
+
+    <div class="highlighted-text">
+        <span>&#x2713;</span> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cumque, rerum?<span class="leaf-emoji">&#x1F331;</span>
+    </div>
+
+    <div class="highlighted-text green-background">
+        <span>&#x2713;</span> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cumque, rerum?<span class="leaf-emoji">&#x1F331;</span>
+    </div>
+
+    <button class="submit-button">submit</button>
+
+    <div class="info-box">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet officiis
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: lightblue;
+    padding: 50px 72px;
+    text-align: center;
+}
+
+.box{
+    background-color: aliceblue;
+    width: 30%;
+    padding: 20px 10px;
+    display: inline-block;
+}
+
+img{
+    width: 100%;
+}
+.text{
+    text-align: left;
+}
+p, b {
+    margin: 04px 0;
+    font-size: 20px;
+}
+
+.foter{
+    margin-top: 20px;
+    text-align: left;    
+}
+.foter1{
+    text-align: left;    
+}
+.btn{
+    padding: 5px 10px;
+    border-radius: 20px;
+    background-color: blue;
+    color: white;
+    width: 90px;
+}
+.btn1{
+    width: 90px;
+}
+.likes-and-comments {
+    display: inline-block;
+    width: 69%;
+    text-align: right;
+}
+.likes-and-comments1 {
+    display: inline-block;
+    width: 78%;
+    text-align: right;
+}

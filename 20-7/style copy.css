@@ -1,0 +1,43 @@
+.parent {
+border: 7px solid black;
+padding: 35px;
+}
+
+.box {
+height: 133px;
+width: 80vw;
+border: 2px solid black;
+}
+
+.box1 {
+background-color: blueviolet;
+position: sticky;
+top: 0px;
+height: 133px;
+/* position: absolute; */
+}
+
+.box2 {
+background-color: chocolate;
+/* position: relative;
+top: 61px;
+left: 39px;
+width: 50vw; */
+}
+
+.box3 {
+background-color: cornflowerblue;
+position: fixed;
+left: 0px;
+bottom: 0px;
+}
+
+.box4 {
+background-color: darkgoldenrod;
+}
+
+.container {
+height: 1330px;
+width: 80vw;
+border: 7px solid black;
+}

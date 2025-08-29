@@ -1,0 +1,151 @@
+.container{
+    width: 90vw;
+    display: grid;
+    justify-content:center;
+    justify-items: center;
+    grid-template-columns: repeat(3,160px);
+    gap: 120px;
+}
+.box{
+    background-color: gray;
+}
+.item{
+    padding: 40px;
+}
+.scalex{
+    transform: scaleX(1);
+    background-color: green;
+}
+.box:hover .scalex{
+    transform: scaleX(2);
+}
+.scaley{
+    transform: scaleY(1);
+    background-color: green;
+}
+.box:hover .scaley{
+    transform: scaleY(2);
+}
+.scale{
+    transform: scale(1);
+    background-color: green;
+}
+.box:hover .scale{
+    transform: scale(2);
+}
+.translate{
+    transform: translate(1,1);
+    background-color: green;
+    transition: transform 0.5s ease-in, background-color 0.5s ease-in-out;
+}
+.box:hover .translate{
+    background-color: yellow;
+    transform: translate(80px,50px);
+}
+.translatey{
+    transform: translateY(1);
+    background-color: green;
+    transition: transform 0.5s ease-in, background-color 0.5s ease-in-out;
+}
+.box:hover .translatey{
+    background-color: yellow;
+    transform: translateY(80px);
+}
+.translatex{
+    transform: translateX(1);
+    background-color: green;
+    transition: transform 0.5s ease-in, background-color 0.5s ease-in-out;
+}
+.box:hover .translatex{
+    background-color: yellow;
+    transform: translate(80px);
+}
+.cx{
+    perspective: 500px;
+}
+.rotatex{
+    transform: rotateX(0);
+    background-color: green;
+    transition: transform 1.5s ease-in, background-color 1.5s ease-in-out;
+}
+.box:hover .rotatex{
+    background-color: yellow;
+    transform-style: preserve-3d;
+    transform: rotateX(450deg);
+}
+.cy{
+    perspective: 500px;
+}
+.rotatey{
+    transform: rotateY(0);
+    background-color: green;
+    transition: transform 1.5s ease-in, background-color 1.5s ease-in-out;
+}
+.box:hover .rotatey{
+    background-color: yellow;
+    transform-style: preserve-3d;
+    transform: rotateY(450deg);
+}
+.cz{
+    perspective: 500px;
+}
+.rotatez{
+    transform: rotateZ(0);
+    background-color: green;
+    transition: transform 1.5s ease-in, background-color 1.5s ease-in-out;
+}
+.box:hover .rotatez{
+    background-color: yellow;
+    transform-style: preserve-3d;
+    transform: rotateZ(450deg);
+}
+.skewx{
+    transform: skewX(0deg);
+    background-color: green;
+    transition: transform 1.5s ease-in, background-color 1.5s ease-in-out;
+}
+.box:hover .rotatez{
+    background-color: yellow;
+    transform-style: preserve-3d;
+    transform: skewX(70deg);
+}
+.skewx{
+    transform: skewX(0deg);
+    background-color: green;
+    transition: transform 1.5s ease-in, background-color 1.5s ease-in-out;
+}
+.box:hover .rotatez{
+    background-color: yellow;
+    transform-style: preserve-3d;
+    transform: skewX(70deg);
+}
+.skewx{
+    transform: skewX(0deg);
+    background-color: green;
+    transition: transform 1.5s ease-in, background-color 1.5s ease-in-out;
+}
+.box:hover .skewx{
+    background-color: yellow;
+    transform-style: preserve-3d;
+    transform: skewX(70deg);
+}
+.skewy{
+    transform: skewY(0deg);
+    background-color: green;
+    transition: transform 1.5s ease-in, background-color 1.5s ease-in-out;
+}
+.box:hover .skewy{
+    background-color: yellow;
+    transform-style: preserve-3d;
+    transform: skewY(70deg);
+}
+.skew{
+    transform: skew(0deg);
+    background-color: green;
+    transition: transform 1.5s ease-in, background-color 1.5s ease-in-out;
+}
+.box:hover .skew{
+    background-color: yellow;
+    transform-style: preserve-3d;
+    transform: skew(70deg,70deg);
+}

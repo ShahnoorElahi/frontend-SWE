@@ -1,0 +1,115 @@
+.container{
+    width: 90vw;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(6,100px);
+    justify-content: center;
+    gap: 100px;
+}
+.box{
+    width: 150px;
+    margin: 20px 20px;
+    background-color: rgb(132, 132, 100);
+    text-align: center;
+    line-height: 130px;
+
+}
+.item{
+    background-color: rgb(118, 214, 214);
+    border: 2px solid salmon;
+}
+.scalex{
+    transform: scaleX(1);
+    transition: transform 0.5s ease-in,background-color 1s ease-in-out;
+
+}
+.box:hover .scalex{
+    transform: scaleX(2);
+    background-color: chocolate;
+   
+
+}
+.scaley{
+    transform: scaley(1);
+      transition: transform 0.5s ease-in;
+}
+.box:hover .scaley{
+    transform: scaley(2);
+  
+}
+.scalez{
+    transform: scale(1);
+    transition: transform 0.5s ease-in;
+}
+.box:hover .scalez{
+    transform: scale(1.5);
+}
+.translatex{
+    transform: translateX(1);
+    transition: transform 0.5s ease;
+}
+.box:hover .translatex{
+    transform: translateX(50px);
+}
+.translatey{
+    transform: translatey(1);
+    transition: transform 0.5s cubic-bezier(0.25, 0.1, 1, -0.14) ,border-radius 0.5s ease;
+}
+.box:hover .translatey{
+    transform: translatey(50px);
+    border-radius: 100px;
+}
+.translate{
+    transform: translate(1,1);
+    transition: transform 0.5s ease;
+}
+.box:hover .translate{
+    transform: translate(50px,50px);
+}
+.skewx{
+    transform: skewX(1);
+    transition: transform 0.5s ease-out;
+
+}
+.box:hover .skewx{
+    transform: skewX(30deg);
+}
+.skewy{
+    transform: skewy(1);
+    transition: transform 0.5s ease-out;
+
+}
+.box:hover .skewy{
+    transform: skewy(30deg);
+}
+.rotatex{
+    transform: rotateX(0deg);
+    transition: transform 0.5s ease;
+}
+.box:hover .rotatex{
+    transform: perspective(500px) scaleZ(2) rotateX(45deg);
+}
+.rotatey{
+    transform: rotatey(0deg);
+    transition: transform 0.5s ease;
+}
+.box:hover .rotatey{
+    transform: perspective(500px) scaleZ(2) rotatey(45deg);
+}
+.rotatez{
+    transform: rotatez(0deg);
+    transition: transform 0.5s ease , background-color 0.5s ease;
+}
+.box:hover .rotatez{
+    transform: rotateZ(360deg);
+    background-color: darkmagenta;
+}
+
+
+.translatez{
+    transform: translateZ(1px);
+       transition: transform 0.5s ease;
+}
+.box:hover .translatez{
+    transform: rotate3d(1,1,1,90deg) translateZ(50px);
+}

@@ -1,0 +1,74 @@
+*{
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav ul li{
+    list-style: none;
+    
+ }
+ nav ul li:hover{
+    background-color: blanchedalmond;
+    cursor: pointer;
+ }
+ nav ul {
+   display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+ }
+ nav{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 10px;
+    padding-bottom: 10px;    
+ }
+ 
+ /* Custom CSS for the slider functionality */
+        .slider-container {
+            position: relative;
+            width: 100%;
+            
+            overflow: hidden;
+            border-radius: 1rem;
+        }
+
+        .slider-img {
+            display: none; /* Hide all images by default */
+            width: 100%;
+            height: auto;
+            border-radius: 1rem;
+        }
+        
+        .slider-img.active {
+            display: block; /* Show only the active image */
+        }
+        
+        /* Styles for the navigation buttons */
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            font-size: 1.5rem;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            border-radius: 9999px; /* Tailwind's rounded-full */
+            border: none;
+            user-select: none; /* Prevent text selection */
+            transition: background-color 0.3s;
+        }
+
+        .slider-btn:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+
+        #prev-btn {
+            left: 1rem;
+        }
+
+        #next-btn {
+            right: 1rem;
+        }
